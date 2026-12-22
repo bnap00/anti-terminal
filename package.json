@@ -29,7 +29,7 @@
     "concurrently": "^9.2.5",
     "cross-env": "^7.0.3",
     "typescript": "^5.9.3",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "packageManager": "pnpm@10.34.9"
 }
